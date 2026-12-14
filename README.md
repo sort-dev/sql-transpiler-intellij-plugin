@@ -165,8 +165,8 @@ The shared dependency catalog is in `build-logic/gradle/libs.versions.toml`.
 `settings.gradle.kts` pins this plugin's SQL family and IntelliJ support versions,
 while retaining explicit overrides such as `-PbrikkSqlVersion=x.y.z`.
 
-The `0.8.0` base uses SQL core/metadata/all verifier modules `1.0.1`, SQL IntelliJ
-support/JDBC/test-support `1.0.1`, DuckDB JDBC `2.0.0.0`, and Brikk Kotlin IntelliJ
+The `0.8.0` base uses SQL core/metadata/all verifier modules `1.0.2`, SQL IntelliJ
+support/JDBC/test-support `1.0.2`, DuckDB JDBC `2.0.0.0`, and Brikk Kotlin IntelliJ
 support `0.3.0`.
 Test-support is a test-only dependency. Formal dependencies resolve through the
 configured public repositories; Maven Local is reserved for explicitly requested
@@ -174,7 +174,7 @@ Brikk snapshots. The fixed vendored Doris parser retains an upstream internal
 `1.2-SNAPSHOT` label; its source pins and SHA-256 are recorded in `vendor/README.md`,
 and it is not a changing Maven dependency.
 
-SQL 1.0.1 and support/test-kit 1.0.1 are published on Maven Central. Normal builds
+SQL 1.0.2 and support/test-kit 1.0.2 are published on Maven Central. Normal builds
 need no candidate repository override. SQL Transpiler does not bundle the optional
 JDBC adapter; it is only a transitive test-kit dependency during tests.
 
